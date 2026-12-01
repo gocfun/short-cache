@@ -1,0 +1,17 @@
+[package]
+name = "gocfun_short_cache"
+version = "0.1.0"
+edition = "2021"
+description = "Bounded in-process TTL/LRU cache with Redis Pub/Sub invalidation"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+futures-util = "0.3.31"
+lru = "0.16.3"
+redis = { version = "0.26", features = ["tokio-comp"] }
+tokio = { version = "1", features = ["rt", "sync", "time"] }
+tracing = "0.1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "test-util"] }
