@@ -128,17 +128,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "gocfun_short_cache"
-version = "0.1.0"
-dependencies = [
- "futures-util",
- "lru",
- "redis",
- "tokio",
- "tracing",
-]
-
-[[package]]
 name = "hashbrown"
 version = "0.16.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -438,6 +427,17 @@ name = "sha1_smol"
 version = "1.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bbfa15b3dddfee50a0fff136974b3e1bde555604ba463834a7eb7deb6417705d"
+
+[[package]]
+name = "short_cache"
+version = "0.1.1"
+dependencies = [
+ "futures-util",
+ "lru",
+ "redis",
+ "tokio",
+ "tracing",
+]
 
 [[package]]
 name = "slab"

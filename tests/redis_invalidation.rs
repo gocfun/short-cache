@@ -1,5 +1,5 @@
-use gocfun_short_cache::{InvalidationChannel, RedisInvalidations, ShortCache};
 use redis::ConnectionAddr;
+use short_cache::{InvalidationChannel, RedisInvalidations, ShortCache};
 use std::{net::ToSocketAddrs, num::NonZeroUsize, time::Duration};
 use tokio::time::{sleep, timeout};
 

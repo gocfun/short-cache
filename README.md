@@ -1,8 +1,8 @@
 # GocFun Short Cache
 
 [![CI](https://github.com/gocfun/short-cache/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/gocfun/short-cache/actions/workflows/ci.yml)
-[![crates.io](https://img.shields.io/crates/v/gocfun_short_cache)](https://crates.io/crates/gocfun_short_cache)
-[![docs.rs](https://docs.rs/gocfun_short_cache/badge.svg)](https://docs.rs/gocfun_short_cache)
+[![crates.io](https://img.shields.io/crates/v/short_cache)](https://crates.io/crates/short_cache)
+[![docs.rs](https://docs.rs/short_cache/badge.svg)](https://docs.rs/short_cache)
 
 A bounded Tokio cache for short-lived data that can be loaded again from its
 source. Each process keeps its own values in memory. Capacity counts entries,
@@ -11,15 +11,18 @@ and the least recently used entry is evicted when the cache fills.
 ## Installation
 
 ```sh
-cargo add gocfun_short_cache
+cargo add short_cache
 ```
+
+Version 0.1.0 was published as [`gocfun_short_cache`](https://crates.io/crates/gocfun_short_cache/0.1.0).
+To migrate, replace the dependency and change your Rust imports to `short_cache`.
 
 ## Local cache
 
 Create a cache for one value type and load a value on demand.
 
 ```rust
-use gocfun_short_cache::ShortCache;
+use short_cache::ShortCache;
 use std::{num::NonZeroUsize, time::Duration};
 
 #[tokio::main(flavor = "current_thread")]
@@ -49,7 +52,7 @@ logical databases. Use distinct key prefixes for datasets sharing a channel.
 Keys sent over Pub/Sub must be 1 to 512 bytes long.
 
 ```rust,no_run
-use gocfun_short_cache::{InvalidationChannel, RedisInvalidations, ShortCache};
+use short_cache::{InvalidationChannel, RedisInvalidations, ShortCache};
 use std::{num::NonZeroUsize, time::Duration};
 
 #[tokio::main(flavor = "current_thread")]

@@ -1,12 +1,12 @@
 [package]
-name = "gocfun_short_cache"
-version = "0.1.0"
+name = "short_cache"
+version = "0.1.1"
 edition = "2021"
 description = "Bounded in-process TTL/LRU cache with Redis Pub/Sub invalidation"
 license = "MIT"
 readme = "README.md"
 repository = "https://github.com/gocfun/short-cache"
-documentation = "https://docs.rs/gocfun_short_cache"
+documentation = "https://docs.rs/short_cache"
 keywords = ["cache", "ttl", "lru", "redis", "tokio"]
 categories = ["caching", "asynchronous"]
 
