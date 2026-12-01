@@ -1,8 +1,18 @@
 # GocFun Short Cache
 
+[![CI](https://github.com/gocfun/short-cache/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/gocfun/short-cache/actions/workflows/ci.yml)
+[![crates.io](https://img.shields.io/crates/v/gocfun_short_cache)](https://crates.io/crates/gocfun_short_cache)
+[![docs.rs](https://docs.rs/gocfun_short_cache/badge.svg)](https://docs.rs/gocfun_short_cache)
+
 A bounded Tokio cache for short-lived data that can be loaded again from its
 source. Each process keeps its own values in memory. Capacity counts entries,
 and the least recently used entry is evicted when the cache fills.
+
+## Installation
+
+```sh
+cargo add gocfun_short_cache
+```
 
 ## Local cache
 
